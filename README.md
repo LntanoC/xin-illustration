@@ -242,24 +242,7 @@ xiaoxing-illustrations/
 
 ## 原项目与作者
 
-小星版改编自 Ian 的 [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)。原项目的创作与授权信息见 [NOTICE.md](NOTICE.md)。
-
-**Ian (伊恩)** — 产品设计师 / AI Builder
-
-GitHub 万星、Dribbble 万粉，用 AI 做好玩的东西，探索 AI + 自由。
-
-- 网站：[ianneo.xyz](https://www.ianneo.xyz)
-- X/Twitter：[@ianneo_ai](https://x.com/ianneo_ai)
-- GitHub：[helloianneo](https://github.com/helloianneo)
-- Indie Builders 社群：[ianneo.xyz/ib](https://ianneo.xyz/ib)
-
-交流合作加我微信，备注来意：
-
-<p>
-  <img src="assets/ian-wechat-qr.jpg" alt="Ian 微信二维码" width="120">
-</p>
-
-扫不了就搜微信号 `ianneoxyz`。
+小星版改编自 [Ian（伊恩）](https://github.com/helloianneo) 的 [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)。
 
 ---
 
